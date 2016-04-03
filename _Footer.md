@@ -1,0 +1,1 @@
+This project will likely be a learning improvment for multiple of my friends to spend time on a big project altogther after some practicing and want to include stuff that'll be added.
